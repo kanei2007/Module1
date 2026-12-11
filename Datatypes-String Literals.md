@@ -11,12 +11,11 @@ To write a Python program to read a string from the user and then print it.
 ## 🧾 Program
 ```
 men_stepped_on_the_moon=input()
-
 print(men_stepped_on_the_moon)
 ```
 ## Output
+![image](https://github.com/user-attachments/assets/4f908af4-3ede-436b-ab3a-ce1aa9a7adc4)
 
-![Screenshot 2025-05-02 113220](https://github.com/user-attachments/assets/40c46648-8c01-4e1b-86d0-5dfa5175d3a1)
 
 ## Result
-Thus, the program has been successfully execute.
+Thus,the Python program to read a string from the user and then print it is created successfully.
